@@ -1,0 +1,116 @@
+[gd_resource type="Resource" script_class="GameData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/runtime/game_data.gd" id="1_data"]
+
+[resource]
+script = ExtResource("1_data")
+cars = Array[Dictionary]([{
+"id": "Vesper", "class": "D", "drive": "FWD", "max_speed_kph": 185.0,
+"zero_to_hundred": 7.8, "grip": 0.62, "mass_kg": 1180.0, "price": 0, "class_multiplier": 1.0,
+"description": "Городской хот-хэтч", "body": {"length": 4.05, "width": 1.74, "height": 1.38, "hood": 0.92, "roof": 1.45}
+}, {
+"id": "Kestrel", "class": "C", "drive": "RWD", "max_speed_kph": 215.0,
+"zero_to_hundred": 6.2, "grip": 0.70, "mass_kg": 1290.0, "price": 12000, "class_multiplier": 1.4,
+"description": "Классическое спорткупе", "body": {"length": 4.48, "width": 1.86, "height": 1.28, "hood": 1.35, "roof": 1.10}
+}, {
+"id": "Vortex", "class": "A", "drive": "AWD", "max_speed_kph": 260.0,
+"zero_to_hundred": 4.1, "grip": 0.84, "mass_kg": 1480.0, "price": 60000, "class_multiplier": 2.6,
+"description": "Среднемоторный суперкар", "body": {"length": 4.62, "width": 2.02, "height": 1.12, "hood": 0.72, "roof": 1.20}
+}, {
+"id": "Meridian", "class": "C", "drive": "AWD", "max_speed_kph": 225.0,
+"zero_to_hundred": 6.0, "grip": 0.74, "mass_kg": 1430.0, "price": 22000, "class_multiplier": 1.6,
+"description": "Спортивный туринг-седан", "body": {"length": 4.72, "width": 1.88, "height": 1.43, "hood": 1.18, "roof": 1.70}
+}, {
+"id": "Raptor", "class": "B", "drive": "AWD", "max_speed_kph": 235.0,
+"zero_to_hundred": 5.4, "grip": 0.80, "mass_kg": 1240.0, "price": 38000, "class_multiplier": 2.0,
+"description": "Раллийный омологационный хэтч", "body": {"length": 4.22, "width": 1.88, "height": 1.46, "hood": 1.00, "roof": 1.45}
+}])
+tracks = Array[Dictionary]([{
+"id": "SunsetLoop", "name": "Sunset Loop", "length_m": 2000.0, "width_m": 14.0, "laps": 3,
+"closed": true, "reward_multiplier": 1.0, "revision": 3, "theme": "canyon",
+"preview": "res://resources/previews/sunset_loop.png", "scene": "res://scenes/tracks/sunset_loop.tscn",
+"control_points": PackedVector3Array(0,0,0, 0,0,-130, 50,2,-215, 25,4,-310, 130,6,-400, 260,7,-400, 330,9,-320, 300,12,-220, 390,15,-145, 460,13,-230, 540,11,-200, 575,8,-80, 520,6,25, 415,3,60, 355,2,145, 430,1,220, 380,0,315, 260,0,330, 180,0,260, 195,0,165, 110,0,140, 35,0,150, 0,0,80)
+}, {
+"id": "HarborSprint", "name": "Harbor Sprint", "length_m": 3000.0, "width_m": 10.0, "laps": 1,
+"closed": false, "reward_multiplier": 1.15, "revision": 3, "theme": "harbor",
+"preview": "res://resources/previews/harbor_sprint.png", "scene": "res://scenes/tracks/harbor_sprint.tscn",
+"control_points": PackedVector3Array(0,0,0, 0,0,-180, 95,0,-290, 205,0,-260, 265,0,-360, 145,0,-475, 95,0,-620, 210,2,-750, 380,7,-790, 475,12,-925, 395,13,-1080, 240,9,-1130, 145,3,-1270, 220,0,-1390, 365,0,-1410, 430,0,-1540, 300,0,-1680, 130,0,-1740, 60,0,-1900, 155,0,-2050, 290,0,-2110, 310,0,-2320)
+}])
+difficulties = Array[Dictionary]([{
+"id": "Easy", "label": "Легко", "skill": 0.55, "speed_multiplier": 0.82, "reward_multiplier": 1.0
+}, {
+"id": "Normal", "label": "Нормально", "skill": 0.72, "speed_multiplier": 0.92, "reward_multiplier": 1.35
+}, {
+"id": "Hard", "label": "Сложно", "skill": 0.88, "speed_multiplier": 1.0, "reward_multiplier": 1.8
+}])
+colors = {
+"Cyan": Color(0.05, 0.9, 1, 1), "Magenta": Color(1, 0.08, 0.48, 1),
+"Orange": Color(1, 0.39, 0.08, 1), "Lime": Color(0.64, 1, 0.12, 1),
+"Violet": Color(0.55, 0.22, 1, 1), "Blue": Color(0.12, 0.35, 1, 1),
+"White": Color(0.9, 0.94, 1, 1), "Graphite": Color(0.12, 0.14, 0.21, 1)
+}
+physics = {
+"spring": 32000.0, "damper": 4500.0, "rest_m": 0.35, "travel_m": 0.25,
+"peak_slip": 0.15, "grip_falloff": 0.75,
+"surfaces": {"Asphalt": 1.0, "Dirt": 0.62, "Grass": 0.45, "Oil": 0.25},
+"gears": [3.2, 2.1, 1.5, 1.15, 0.9, 0.72], "final_drive": 3.6,
+"max_rpm": 7500.0, "idle_rpm": 900.0, "shift_up_rpm": 6800.0, "shift_down_rpm": 3200.0,
+"steer_low_deg": 32.0, "steer_high_deg": 8.0, "steer_high_speed_kph": 200.0,
+"handbrake_rear_grip": 0.35, "downforce_k": 2.0, "center_of_mass_y": -0.35,
+"ticks_per_second": 60, "anti_rollover_seconds": 2.0,
+"grid_spacing_m": 8.0, "opponents": 5, "respawn_penalty_seconds": 2.0,
+"handling": {
+"wheel_radius_m": 0.32, "wheel_width_m": 0.24, "wheelbase_ratio": 0.64, "track_width_ratio": 0.86,
+"linear_damping": 0.0, "angular_damping": 0.8, "suspension_max_g": 1.5,
+"tire_mu_scale": 2.0, "slip_speed_floor": 3.0, "steering_rate_rad_s": 1.8,
+"torque_reference_ratio": 2.4, "torque_low": 0.75, "torque_high": 0.85,
+"brake_accel": 11.0, "engine_brake_accel": 0.55, "reverse_accel": 2.8, "reverse_max_kph": 22.0,
+"locked_wheel_grip": 0.25, "wheelspin_grip": 0.65, "shift_seconds": 0.18,
+"governor_band": 0.04, "aero_drag": 0.45, "rolling_drag": 3.0,
+"drift_min_speed_mps": 8.0, "drift_min_slip": 0.18, "drift_max_slip": 3.5,
+"fall_reset_y": -12.0
+}
+}
+nitro = {
+"capacity": 100.0, "consumption_per_second": 35.0, "traction_bonus": 0.45,
+"speed_bonus": 0.12, "drift_gain_per_second": 8.0, "coin_gain": 5.0,
+"slipstream_gain_per_second": 10.0, "passive_gain_per_second": 2.0
+}
+ai = {
+"lookahead_factor": 0.6, "lookahead_min_m": 8.0, "lookahead_max_m": 45.0,
+"overtake_offsets": 5, "stuck_speed_mps": 2.0, "stuck_seconds": 2.5, "reverse_seconds": 1.5,
+"rubber_band_gap_m": 80.0, "rubber_band_min": 0.88, "rubber_band_max": 1.10
+}
+economy = {
+"place_rewards": [1200, 850, 620, 450, 330, 250], "drift_points_per_credit": 10,
+"drift_reward_cap": 800, "clean_lap_reward": 300, "upgrade_base_cost": 1500.0,
+"upgrade_cost_growth": 1.8, "upgrade_max_level": 3, "coin_values": [15, 40, 100], "coin_count": 70,
+"engine_gain_per_level": 0.08, "tire_gain_per_level": 0.06, "nitro_gain_per_level": 0.15
+}
+camera = {
+"distance_min": 6.2, "distance_max": 7.6, "height_min": 2.3, "height_max": 2.9,
+"fov_min": 60.0, "fov_max": 78.0, "nitro_fov_bonus": 12.0,
+"position_damping": 0.35, "rotation_damping": 0.25,
+"speed_reference_kph": 200.0, "look_height": 0.55, "look_ahead": 2.0,
+"collision_margin": 0.25, "collision_radius": 0.20, "shake_radians": 0.004
+}
+visual = {
+"bloom_threshold_target": 1.1, "bloom_intensity_target": 0.6,
+"saturation_target": 1.10, "vignette": 0.22, "motion_blur_min": 0.35, "motion_blur_max": 0.7,
+"sun_color": Color(1, 0.690196, 0.478431, 1), "sun_energy": 1.4
+}
+audio = {"engine_pitch_min": 0.7, "engine_pitch_max": 2.2}
+gameplay = {
+"coin_radius": 2.4, "pad_duration": 1.8, "pad_spacing": 430.0,
+"oil_duration": 1.2, "oil_spacing": 620.0, "slipstream_distance": 25.0,
+"slipstream_width": 2.2, "drift_score_rate": 14.0, "drift_bank_delay": 1.0,
+"cone_count": 26, "skid_capacity": 2000, "skid_spacing": 0.65,
+"speed_gate_fractions": [0.16, 0.49, 0.87], "speed_gate_targets": [85.0, 100.0, 115.0],
+"speed_gate_rewards": [150, 200, 250], "ring_count": 8, "ring_reward": 60,
+"ring_nitro": 18.0, "ring_chain_seconds": 9.0, "drift_zone_fractions": [0.24, 0.63],
+"drift_zone_length": 135.0, "drift_zone_target": 1200.0, "drift_zone_reward": 300,
+"scenery_spacing": 22.0,
+"overtake_reward": 100, "near_miss_reward": 50, "airtime_reward": 120,
+"challenge_reward": 500, "challenge_coin_target": 12, "challenge_drift_target": 3500,
+"challenge_overtake_target": 3
+}

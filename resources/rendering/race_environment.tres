@@ -1,0 +1,29 @@
+[gd_resource type="Environment" load_steps=4 format=3]
+
+[ext_resource type="Shader" path="res://shaders/gradient_sky.gdshader" id="1_sky"]
+
+[sub_resource type="ShaderMaterial" id="SkyMaterial"]
+shader = ExtResource("1_sky")
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("SkyMaterial")
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky")
+background_color = Color(0.08627451, 0.0627451, 0.14509805, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.63, 0.68, 0.81, 1)
+ambient_light_energy = 0.68
+tonemap_mode = 3
+glow_enabled = true
+glow_intensity = 0.6
+glow_hdr_threshold = 1.1
+fog_enabled = true
+fog_mode = 0
+fog_light_color = Color(0.56, 0.60, 0.68, 1)
+fog_density = 0.0035
+fog_depth_begin = 50.0
+fog_depth_end = 200.0
+fog_sky_affect = 0.25
+glow_strength = 0.8

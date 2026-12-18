@@ -1,0 +1,125 @@
+[gd_resource type="Theme" load_steps=11 format=3]
+
+[sub_resource type="SystemFont" id="Mono"]
+font_names = PackedStringArray("JetBrains Mono", "Cascadia Mono", "Consolas", "DejaVu Sans Mono")
+font_weight = 500
+
+[sub_resource type="StyleBoxFlat" id="Glass"]
+bg_color = Color(0.025, 0.043, 0.095, 0.56)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.3, 0.8, 0.9, 0.25)
+corner_radius_top_left = 8
+corner_radius_bottom_right = 8
+content_margin_left = 18.0
+content_margin_right = 18.0
+content_margin_top = 9.0
+content_margin_bottom = 9.0
+shadow_color = Color(0, 0.7, 1, 0.08)
+shadow_size = 8
+
+[sub_resource type="StyleBoxFlat" id="Hover"]
+bg_color = Color(0.035, 0.17, 0.24, 0.76)
+border_width_left = 3
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 1, 1, 0.95)
+corner_radius_top_left = 8
+corner_radius_bottom_right = 8
+content_margin_left = 18.0
+content_margin_right = 18.0
+content_margin_top = 9.0
+content_margin_bottom = 9.0
+shadow_color = Color(0, 1, 1, 0.22)
+shadow_size = 12
+
+[sub_resource type="StyleBoxFlat" id="Pressed"]
+bg_color = Color(0.04, 0.30, 0.37, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 1, 1, 1)
+content_margin_left = 18.0
+content_margin_right = 18.0
+content_margin_top = 9.0
+content_margin_bottom = 9.0
+
+[sub_resource type="StyleBoxFlat" id="Focus"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 1, 1, 0.7)
+expand_margin_left = 3.0
+expand_margin_top = 3.0
+expand_margin_right = 3.0
+expand_margin_bottom = 3.0
+corner_radius_top_left = 8
+corner_radius_bottom_right = 8
+
+[sub_resource type="StyleBoxFlat" id="Disabled"]
+bg_color = Color(0.06, 0.07, 0.10, 0.88)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.23, 0.27, 0.33, 0.6)
+content_margin_left = 18.0
+content_margin_right = 18.0
+content_margin_top = 9.0
+content_margin_bottom = 9.0
+
+[sub_resource type="StyleBoxFlat" id="Track"]
+bg_color = Color(0.012, 0.025, 0.055, 0.94)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_left = 4
+corner_radius_bottom_right = 4
+
+[sub_resource type="Gradient" id="NitroGradient"]
+colors = PackedColorArray(0.12, 0.29, 1, 1, 0, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="NitroTexture"]
+gradient = SubResource("NitroGradient")
+width = 256
+height = 8
+fill_from = Vector2(0, 0)
+fill_to = Vector2(1, 0)
+
+[sub_resource type="StyleBoxTexture" id="NitroFill"]
+texture = SubResource("NitroTexture")
+
+[resource]
+default_font = SubResource("Mono")
+default_font_size = 17
+Button/colors/font_color = Color(0.86, 0.94, 1, 1)
+Button/colors/font_hover_color = Color(0, 1, 1, 1)
+Button/colors/font_focus_color = Color(0, 1, 1, 1)
+Button/colors/font_pressed_color = Color(1, 1, 1, 1)
+Button/colors/font_disabled_color = Color(0.40, 0.46, 0.55, 1)
+Button/styles/normal = SubResource("Glass")
+Button/styles/hover = SubResource("Hover")
+Button/styles/pressed = SubResource("Pressed")
+Button/styles/focus = SubResource("Focus")
+Button/styles/disabled = SubResource("Disabled")
+OptionButton/styles/normal = SubResource("Glass")
+OptionButton/styles/hover = SubResource("Hover")
+OptionButton/styles/pressed = SubResource("Pressed")
+OptionButton/styles/focus = SubResource("Focus")
+OptionButton/styles/disabled = SubResource("Disabled")
+PanelContainer/styles/panel = SubResource("Glass")
+TabContainer/styles/panel = SubResource("Glass")
+TabContainer/styles/tab_selected = SubResource("Hover")
+TabContainer/styles/tab_unselected = SubResource("Glass")
+ProgressBar/styles/background = SubResource("Track")
+ProgressBar/styles/fill = SubResource("NitroFill")
+PopupMenu/styles/panel = SubResource("Glass")
+PopupMenu/styles/hover = SubResource("Hover")
+PopupMenu/colors/font_color = Color(0.86, 0.94, 1, 1)
+Label/colors/font_color = Color(0.86, 0.94, 1, 1)
+HSlider/styles/slider = SubResource("Track")

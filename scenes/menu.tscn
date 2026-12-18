@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="Environment" path="res://resources/rendering/race_environment.tres" id="1_yqeox"]
+
+[node name="Menu" type="Node3D" unique_id=1212833028]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=280226864]
+environment = ExtResource("1_yqeox")

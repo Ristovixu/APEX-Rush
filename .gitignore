@@ -1,0 +1,37 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Local builds, logs and editor settings
+/builds/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+export_credentials.cfg
+
+# Archived Unity prototype and original asset-pack duplicates
+/ApexRush/
+/kenney_*/
+
+# Local reports and working notes; publish only curated documentation
+/tools/
+/PLAN.md
+/FILE_TREE.md
+/REGISTRY.md
+/docs/*
+!/docs/.gdignore
+!/docs/DEVELOPMENT.md
+!/docs/images/
